@@ -1,0 +1,16 @@
+{
+    "model_name": "VAS YOLOv8n Fine-Tuned Model",
+    "version": "1.0",
+    "architecture": "YOLOv8n",
+    "task": "object_detection",
+    "input_size": 640,
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.45,
+    "classes": {
+        "0": "gesture_use",
+        "1": "look_at_others_work",
+        "2": "normal",
+        "3": "paper_cheating",
+        "4": "phone_cheating"
+    }
+}
